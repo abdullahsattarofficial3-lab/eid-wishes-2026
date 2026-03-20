@@ -179,7 +179,7 @@
     </div>
 
     <script>
-        // Supabase Configuration FIXED URL
+        // Supabase Configuration - FIXED & CLEANED
         const URL = "https://shlknitlvnqkqymyyiou.supabase.co"; 
         const KEY = "sb_publishable_lbAg633k00ygGltj094YNg_lIh9YfHd";
 
@@ -199,13 +199,15 @@
             status.innerText = "Connecting to Secure Server... 🚀";
             status.style.color = "#fff";
 
+            // Fixed Table Name: 'Wishes' (Match your Supabase Dashboard)
             const { error } = await supabaseClient
-                .from('wishes')
+                .from('Wishes') 
                 .insert([{ user_name: name, message: wish }]);
 
             if (error) {
                 status.innerText = "❌ Error: " + error.message;
                 status.style.color = "#f87171";
+                console.error("Supabase Error:", error);
             } else {
                 confetti({
                     particleCount: 150,
