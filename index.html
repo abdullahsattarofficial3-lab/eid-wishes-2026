@@ -30,7 +30,6 @@
             overflow: hidden;
         }
 
-        /* 3D Floating Background Elements */
         .bg-shape {
             position: absolute;
             background: linear-gradient(45deg, var(--accent), transparent);
@@ -45,7 +44,6 @@
             to { transform: translate(50px, 100px) rotate(360deg); }
         }
 
-        /* Professional 3D Card */
         .card {
             background: var(--glass);
             backdrop-filter: blur(20px);
@@ -181,8 +179,8 @@
     </div>
 
     <script>
-        // Supabase Configuration
-        const URL = "https://shlknitlvnqkqymyylou.supabase.co";
+        // Supabase Configuration FIXED URL
+        const URL = "https://shlknitlvnqkqymyyiou.supabase.co"; 
         const KEY = "sb_publishable_lbAg633k00ygGltj094YNg_lIh9YfHd";
 
         const supabaseClient = supabase.createClient(URL, KEY);
@@ -209,7 +207,6 @@
                 status.innerText = "❌ Error: " + error.message;
                 status.style.color = "#f87171";
             } else {
-                // Professional Celebration Effect
                 confetti({
                     particleCount: 150,
                     spread: 70,
